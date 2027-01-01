@@ -1,8 +1,9 @@
 import pandas as pd
+import re
 
 # Reading CSV file
 
-df=pd.read_csv(r'..\data\data.csv',encoding = "ISO-8859-1")
+# df=pd.read_csv(r'..\data\data.csv',encoding = "ISO-8859-1")
 # print(df)
 
 # Sorting the dataframe
@@ -56,4 +57,57 @@ df=pd.read_csv(r'..\data\data.csv',encoding = "ISO-8859-1")
 
 # iloc = extracting the rows based on index number
 # loc = extracting the rows based on some data in rows..
+
+def filter_df():
+
+    # filtering using in single line with multiple filter location
+
+    # newdf = df.loc[(df['Type 1'] == "Fire")  & (df['Type 2'] == "Flying") & (df['HP'] > 80)]
+    # print(newdf)
+
+    # newdf = df.loc[(df['Type 1'] == 'Ground') & (df['Legendary'] == True) & (df['Attack'] < 150)]
+    # print(newdf)
+    # newdf.reset_index(drop=True, inplace=True)
+    # print(newdf)
+
+    # Filter the date with some specific string
+
+    # venuedf = df.loc[(df['Name'].str.contains('Venusaur'))]
+    # venuedf.reset_index(drop=True, inplace=True)
+    # print(venuedf)
+
+    # Above str.contains is case sensitive so will ignore if Venusaur = VENUSAUR
+    # so, to get the all value we need to use the regular expression to ignore the cases.We need to import re as well
+    # venuedf = df.loc[(df['Name'].str.contains('Venusaur', regex=True, flags = re.I))]
+    # venuedf.reset_index(drop = True, inplace=True)
+    # print(venuedf)
+
+    # How to chnage the values in excel
+    # df.loc[df['Type 2'] == 'Ice', "Type 2"] = "Ice Cream"
+    # print(df)
+
+    # Changing multiple columns 
+
+    # df.loc[df['Total'] > 750, ['Generation' , 'Legendary']] = ['Santhosh', 'Uday']
+    # print(df.loc[df['Total'] > 500])
+    # df.to_csv(r'modified.csv') # if you want to write in same file just give the same file name so that it will override it.
+    # #but remember you cannot revert it
+
+    # Groupby the excel using
+    # df.read_excel(r'departments.xlsx')
+    # print(df)
+    # newdf = df.groupby(['Department']).mean(numeric_only=True)
+    # print(newdf)
+    # Summation of values in Type 1 column.Remember this sum will also merge the string values
+    # df=pd.read_excel(r'..\data\departments.xlsx')
+    # newdf=df.groupby(['Salary']).sum()
+    # print(newdf)
+    # newdf=df.groupby(['Salary'], as_index=False).sum()
+    # print(newdf['Salary'])
+    # couting the valeus after grouped
+    df=pd.read_csv(r'..\data\data.csv', encoding = "ISO-8859-1")
+    newdf = df.groupby(['Type 1']).count()['Name']
+    print(newdf)
+
+filter_df()
 

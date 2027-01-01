@@ -1,11 +1,11 @@
 #,Name,Type 1,Type 2,Total,HP,Attack,Defense,Sp. Atk,Sp. Def,Speed,Generation,Legendary,Total
 1,Bulbasaur,Grass,Poison,318,45,49,49,65,65,45,1,FALSE,318
 2,Ivysaur,Grass,Poison,405,60,62,63,80,80,60,1,FALSE,405
-3,Venusaur,Grass,Poison,525,80,82,83,100,100,80,1,FALSE,525
+3,VENUSAUR,Grass,Poison,525,80,82,83,100,100,80,1,FALSE,525
 3,VenusaurMega Venusaur,Grass,Poison,625,80,100,123,122,120,80,1,FALSE,625
-4,Charmander,Fire,,309,39,52,43,60,50,65,1,FALSE,309
-5,Charmeleon,Fire,,405,58,64,58,80,65,80,1,FALSE,405
-6,Charizard,Fire,Flying,534,78,84,78,109,85,100,1,FALSE,534
+4,Charmander,Fire,Ice,309,39,52,43,60,50,65,1,FALSE,309
+5,Charmeleon,Fire,Ice,405,58,64,58,80,65,80,1,FALSE,405
+6,Charizard,Fire,Ice,534,78,84,78,109,85,100,1,FALSE,534
 6,CharizardMega Charizard X,Fire,Dragon,634,78,130,111,130,85,100,1,FALSE,634
 6,CharizardMega Charizard Y,Fire,Flying,634,78,104,78,159,115,100,1,FALSE,634
 7,Squirtle,Water,,314,44,48,65,50,64,43,1,FALSE,314
@@ -736,7 +736,7 @@
 666,Vivillon,Bug,Flying,411,80,52,50,90,50,89,6,FALSE,411
 667,Litleo,Fire,Normal,369,62,50,58,73,54,72,6,FALSE,369
 668,Pyroar,Fire,Normal,507,86,68,72,109,66,106,6,FALSE,507
-669,Flabébé,Fairy,,303,44,38,39,61,79,42,6,FALSE,303
+669,Flabï¿½bï¿½,Fairy,,303,44,38,39,61,79,42,6,FALSE,303
 670,Floette,Fairy,,371,54,45,47,75,98,52,6,FALSE,371
 671,Florges,Fairy,,552,78,65,68,112,154,75,6,FALSE,552
 672,Skiddo,Grass,,350,66,65,48,62,57,52,6,FALSE,350
