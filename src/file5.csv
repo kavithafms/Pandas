@@ -1,0 +1,82 @@
+,Unnamed: 0,#,Name,Type 1,Type 2,Total,HP,Attack,Defense,Sp. Atk,Sp. Def,Speed,Generation,Legendary,Total.1
+324,324,300,Skitty,Normal,,260,50,45,45,35,35,50,3,False,260
+325,325,301,Delcatty,Normal,,380,70,65,65,55,55,70,3,False,380
+326,326,302,Sableye,Dark,Ghost,380,50,75,75,65,65,50,3,False,380
+327,327,302,SableyeMega Sableye,Dark,Ghost,480,50,85,125,85,115,20,3,False,480
+328,328,303,Mawile,Steel,Fairy,380,50,85,85,55,55,50,3,False,380
+329,329,303,MawileMega Mawile,Steel,Fairy,480,50,105,125,55,95,50,3,False,480
+330,330,304,Aron,Steel,Rock,330,50,70,100,40,40,30,3,False,330
+331,331,305,Lairon,Steel,Rock,430,60,90,140,50,50,40,3,False,430
+332,332,306,Aggron,Steel,Rock,530,70,110,180,60,60,50,3,False,530
+333,333,306,AggronMega Aggron,Steel,,630,70,140,230,60,80,50,3,False,630
+334,334,307,Meditite,Fighting,Psychic,280,30,40,55,40,55,60,3,False,280
+335,335,308,Medicham,Fighting,Psychic,410,60,60,75,60,75,80,3,False,410
+336,336,308,MedichamMega Medicham,Fighting,Psychic,510,60,100,85,80,85,100,3,False,510
+337,337,309,Electrike,Electric,,295,40,45,40,65,40,65,3,False,295
+338,338,310,Manectric,Electric,,475,70,75,60,105,60,105,3,False,475
+339,339,310,ManectricMega Manectric,Electric,,575,70,75,80,135,80,135,3,False,575
+340,340,311,Plusle,Electric,,405,60,50,40,85,75,95,3,False,405
+341,341,312,Minun,Electric,,405,60,40,50,75,85,95,3,False,405
+342,342,313,Volbeat,Bug,,400,65,73,55,47,75,85,3,False,400
+343,343,314,Illumise,Bug,,400,65,47,55,73,75,85,3,False,400
+344,344,315,Roselia,Grass,Poison,400,50,60,45,100,80,65,3,False,400
+345,345,316,Gulpin,Poison,,302,70,43,53,43,53,40,3,False,302
+346,346,317,Swalot,Poison,,467,100,73,83,73,83,55,3,False,467
+347,347,318,Carvanha,Water,Dark,305,45,90,20,65,20,65,3,False,305
+348,348,319,Sharpedo,Water,Dark,460,70,120,40,95,40,95,3,False,460
+349,349,319,SharpedoMega Sharpedo,Water,Dark,560,70,140,70,110,65,105,3,False,560
+350,350,320,Wailmer,Water,,400,130,70,35,70,35,60,3,False,400
+351,351,321,Wailord,Water,,500,170,90,45,90,45,60,3,False,500
+352,352,322,Numel,Fire,Ground,305,60,60,40,65,45,35,3,False,305
+353,353,323,Camerupt,Fire,Ground,460,70,100,70,105,75,40,3,False,460
+354,354,323,CameruptMega Camerupt,Fire,Ground,560,70,120,100,145,105,20,3,False,560
+355,355,324,Torkoal,Fire,,470,70,85,140,85,70,20,3,False,470
+356,356,325,Spoink,Psychic,,330,60,25,35,70,80,60,3,False,330
+357,357,326,Grumpig,Psychic,,470,80,45,65,90,110,80,3,False,470
+358,358,327,Spinda,Normal,,360,60,60,60,60,60,60,3,False,360
+359,359,328,Trapinch,Ground,,290,45,100,45,45,45,10,3,False,290
+360,360,329,Vibrava,Ground,Dragon,340,50,70,50,50,50,70,3,False,340
+361,361,330,Flygon,Ground,Dragon,520,80,100,80,80,80,100,3,False,520
+362,362,331,Cacnea,Grass,,335,50,85,40,85,40,35,3,False,335
+363,363,332,Cacturne,Grass,Dark,475,70,115,60,115,60,55,3,False,475
+364,364,333,Swablu,Normal,Flying,310,45,40,60,40,75,50,3,False,310
+365,365,334,Altaria,Dragon,Flying,490,75,70,90,70,105,80,3,False,490
+366,366,334,AltariaMega Altaria,Dragon,Fairy,590,75,110,110,110,105,80,3,False,590
+367,367,335,Zangoose,Normal,,458,73,115,60,60,60,90,3,False,458
+368,368,336,Seviper,Poison,,458,73,100,60,100,60,65,3,False,458
+369,369,337,Lunatone,Rock,Psychic,440,70,55,65,95,85,70,3,False,440
+370,370,338,Solrock,Rock,Psychic,440,70,95,85,55,65,70,3,False,440
+371,371,339,Barboach,Water,Ground,288,50,48,43,46,41,60,3,False,288
+372,372,340,Whiscash,Water,Ground,468,110,78,73,76,71,60,3,False,468
+373,373,341,Corphish,Water,,308,43,80,65,50,35,35,3,False,308
+374,374,342,Crawdaunt,Water,Dark,468,63,120,85,90,55,55,3,False,468
+375,375,343,Baltoy,Ground,Psychic,300,40,40,55,40,70,55,3,False,300
+376,376,344,Claydol,Ground,Psychic,500,60,70,105,70,120,75,3,False,500
+377,377,345,Lileep,Rock,Grass,355,66,41,77,61,87,23,3,False,355
+378,378,346,Cradily,Rock,Grass,495,86,81,97,81,107,43,3,False,495
+379,379,347,Anorith,Rock,Bug,355,45,95,50,40,50,75,3,False,355
+380,380,348,Armaldo,Rock,Bug,495,75,125,100,70,80,45,3,False,495
+381,381,349,Feebas,Water,,200,20,15,20,10,55,80,3,False,200
+382,382,350,Milotic,Water,,540,95,60,79,100,125,81,3,False,540
+383,383,351,Castform,Normal,,420,70,70,70,70,70,70,3,False,420
+384,384,352,Kecleon,Normal,,440,60,90,70,60,120,40,3,False,440
+385,385,353,Shuppet,Ghost,,295,44,75,35,63,33,45,3,False,295
+386,386,354,Banette,Ghost,,455,64,115,65,83,63,65,3,False,455
+387,387,354,BanetteMega Banette,Ghost,,555,64,165,75,93,83,75,3,False,555
+388,388,355,Duskull,Ghost,,295,20,40,90,30,90,25,3,False,295
+389,389,356,Dusclops,Ghost,,455,40,70,130,60,130,25,3,False,455
+390,390,357,Tropius,Grass,Flying,460,99,68,83,72,87,51,3,False,460
+391,391,358,Chimecho,Psychic,,425,65,50,70,95,80,65,3,False,425
+392,392,359,Absol,Dark,,465,65,130,60,75,60,75,3,False,465
+393,393,359,AbsolMega Absol,Dark,,565,65,150,60,115,60,115,3,False,565
+394,394,360,Wynaut,Psychic,,260,95,23,48,23,48,23,3,False,260
+395,395,361,Snorunt,Ice,,300,50,50,50,50,50,50,3,False,300
+396,396,362,Glalie,Ice,,480,80,80,80,80,80,80,3,False,480
+397,397,362,GlalieMega Glalie,Ice,,580,80,120,80,120,80,100,3,False,580
+398,398,363,Spheal,Ice,Water,290,70,40,50,55,50,25,3,False,290
+399,399,364,Sealeo,Ice,Water,410,90,60,70,75,70,45,3,False,410
+400,400,365,Walrein,Ice,Water,530,110,80,90,95,90,65,3,False,530
+401,401,366,Clamperl,Water,,345,35,64,85,74,55,32,3,False,345
+402,402,367,Huntail,Water,,485,55,104,105,94,75,52,3,False,485
+403,403,368,Gorebyss,Water,,485,55,84,105,114,75,52,3,False,485
+404,404,369,Relicanth,Water,Rock,485,100,90,130,45,65,55,3,False,485

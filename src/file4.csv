@@ -1,0 +1,82 @@
+,Unnamed: 0,#,Name,Type 1,Type 2,Total,HP,Attack,Defense,Sp. Atk,Sp. Def,Speed,Generation,Legendary,Total.1
+243,243,225,Delibird,Ice,Flying,330,45,55,45,65,45,75,2,False,330
+244,244,226,Mantine,Water,Flying,465,65,40,70,80,140,70,2,False,465
+245,245,227,Skarmory,Steel,Flying,465,65,80,140,40,70,70,2,False,465
+246,246,228,Houndour,Dark,Fire,330,45,60,30,80,50,65,2,False,330
+247,247,229,Houndoom,Dark,Fire,500,75,90,50,110,80,95,2,False,500
+248,248,229,HoundoomMega Houndoom,Dark,Fire,600,75,90,90,140,90,115,2,False,600
+249,249,230,Kingdra,Water,Dragon,540,75,95,95,95,95,85,2,False,540
+250,250,231,Phanpy,Ground,,330,90,60,60,40,40,40,2,False,330
+251,251,232,Donphan,Ground,,500,90,120,120,60,60,50,2,False,500
+252,252,233,Porygon2,Normal,,515,85,80,90,105,95,60,2,False,515
+253,253,234,Stantler,Normal,,465,73,95,62,85,65,85,2,False,465
+254,254,235,Smeargle,Normal,,250,55,20,35,20,45,75,2,False,250
+255,255,236,Tyrogue,Fighting,,210,35,35,35,35,35,35,2,False,210
+256,256,237,Hitmontop,Fighting,,455,50,95,95,35,110,70,2,False,455
+257,257,238,Smoochum,Ice,Psychic,305,45,30,15,85,65,65,2,False,305
+258,258,239,Elekid,Electric,,360,45,63,37,65,55,95,2,False,360
+259,259,240,Magby,Fire,,365,45,75,37,70,55,83,2,False,365
+260,260,241,Miltank,Normal,,490,95,80,105,40,70,100,2,False,490
+261,261,242,Blissey,Normal,,540,255,10,10,75,135,55,2,False,540
+262,262,243,Raikou,Electric,,580,90,85,75,115,100,115,2,True,580
+263,263,244,Entei,Fire,,580,115,115,85,90,75,100,2,True,580
+264,264,245,Suicune,Water,,580,100,75,115,90,115,85,2,True,580
+265,265,246,Larvitar,Rock,Ground,300,50,64,50,45,50,41,2,False,300
+266,266,247,Pupitar,Rock,Ground,410,70,84,70,65,70,51,2,False,410
+267,267,248,Tyranitar,Rock,Dark,600,100,134,110,95,100,61,2,False,600
+268,268,248,TyranitarMega Tyranitar,Rock,Dark,700,100,164,150,95,120,71,2,False,700
+269,269,249,Lugia,Psychic,Flying,680,106,90,130,90,154,110,2,True,680
+270,270,250,Ho-oh,Fire,Flying,680,106,130,90,110,154,90,2,True,680
+271,271,251,Celebi,Psychic,Grass,600,100,100,100,100,100,100,2,False,600
+272,272,252,Treecko,Grass,,310,40,45,35,65,55,70,3,False,310
+273,273,253,Grovyle,Grass,,405,50,65,45,85,65,95,3,False,405
+274,274,254,Sceptile,Grass,,530,70,85,65,105,85,120,3,False,530
+275,275,254,SceptileMega Sceptile,Grass,Dragon,630,70,110,75,145,85,145,3,False,630
+276,276,255,Torchic,Fire,,310,45,60,40,70,50,45,3,False,310
+277,277,256,Combusken,Fire,Fighting,405,60,85,60,85,60,55,3,False,405
+278,278,257,Blaziken,Fire,Fighting,530,80,120,70,110,70,80,3,False,530
+279,279,257,BlazikenMega Blaziken,Fire,Fighting,630,80,160,80,130,80,100,3,False,630
+280,280,258,Mudkip,Water,,310,50,70,50,50,50,40,3,False,310
+281,281,259,Marshtomp,Water,Ground,405,70,85,70,60,70,50,3,False,405
+282,282,260,Swampert,Water,Ground,535,100,110,90,85,90,60,3,False,535
+283,283,260,SwampertMega Swampert,Water,Ground,635,100,150,110,95,110,70,3,False,635
+284,284,261,Poochyena,Dark,,220,35,55,35,30,30,35,3,False,220
+285,285,262,Mightyena,Dark,,420,70,90,70,60,60,70,3,False,420
+286,286,263,Zigzagoon,Normal,,240,38,30,41,30,41,60,3,False,240
+287,287,264,Linoone,Normal,,420,78,70,61,50,61,100,3,False,420
+288,288,265,Wurmple,Bug,,195,45,45,35,20,30,20,3,False,195
+289,289,266,Silcoon,Bug,,205,50,35,55,25,25,15,3,False,205
+290,290,267,Beautifly,Bug,Flying,395,60,70,50,100,50,65,3,False,395
+291,291,268,Cascoon,Bug,,205,50,35,55,25,25,15,3,False,205
+292,292,269,Dustox,Bug,Poison,385,60,50,70,50,90,65,3,False,385
+293,293,270,Lotad,Water,Grass,220,40,30,30,40,50,30,3,False,220
+294,294,271,Lombre,Water,Grass,340,60,50,50,60,70,50,3,False,340
+295,295,272,Ludicolo,Water,Grass,480,80,70,70,90,100,70,3,False,480
+296,296,273,Seedot,Grass,,220,40,40,50,30,30,30,3,False,220
+297,297,274,Nuzleaf,Grass,Dark,340,70,70,40,60,40,60,3,False,340
+298,298,275,Shiftry,Grass,Dark,480,90,100,60,90,60,80,3,False,480
+299,299,276,Taillow,Normal,Flying,270,40,55,30,30,30,85,3,False,270
+300,300,277,Swellow,Normal,Flying,430,60,85,60,50,50,125,3,False,430
+301,301,278,Wingull,Water,Flying,270,40,30,30,55,30,85,3,False,270
+302,302,279,Pelipper,Water,Flying,430,60,50,100,85,70,65,3,False,430
+303,303,280,Ralts,Psychic,Fairy,198,28,25,25,45,35,40,3,False,198
+304,304,281,Kirlia,Psychic,Fairy,278,38,35,35,65,55,50,3,False,278
+305,305,282,Gardevoir,Psychic,Fairy,518,68,65,65,125,115,80,3,False,518
+306,306,282,GardevoirMega Gardevoir,Psychic,Fairy,618,68,85,65,165,135,100,3,False,618
+307,307,283,Surskit,Bug,Water,269,40,30,32,50,52,65,3,False,269
+308,308,284,Masquerain,Bug,Flying,414,70,60,62,80,82,60,3,False,414
+309,309,285,Shroomish,Grass,,295,60,40,60,40,60,35,3,False,295
+310,310,286,Breloom,Grass,Fighting,460,60,130,80,60,60,70,3,False,460
+311,311,287,Slakoth,Normal,,280,60,60,60,35,35,30,3,False,280
+312,312,288,Vigoroth,Normal,,440,80,80,80,55,55,90,3,False,440
+313,313,289,Slaking,Normal,,670,150,160,100,95,65,100,3,False,670
+314,314,290,Nincada,Bug,Ground,266,31,45,90,30,30,40,3,False,266
+315,315,291,Ninjask,Bug,Flying,456,61,90,45,50,50,160,3,False,456
+316,316,292,Shedinja,Bug,Ghost,236,1,90,45,30,30,40,3,False,236
+317,317,293,Whismur,Normal,,240,64,51,23,51,23,28,3,False,240
+318,318,294,Loudred,Normal,,360,84,71,43,71,43,48,3,False,360
+319,319,295,Exploud,Normal,,490,104,91,63,91,73,68,3,False,490
+320,320,296,Makuhita,Fighting,,237,72,60,30,20,30,25,3,False,237
+321,321,297,Hariyama,Fighting,,474,144,120,60,40,60,50,3,False,474
+322,322,298,Azurill,Normal,Fairy,190,50,20,40,20,40,20,3,False,190
+323,323,299,Nosepass,Rock,,375,30,45,135,45,90,30,3,False,375

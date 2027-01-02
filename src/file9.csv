@@ -1,0 +1,82 @@
+,Unnamed: 0,#,Name,Type 1,Type 2,Total,HP,Attack,Defense,Sp. Atk,Sp. Def,Speed,Generation,Legendary,Total.1
+648,648,587,Emolga,Electric,Flying,428,55,75,60,75,60,103,5,False,428
+649,649,588,Karrablast,Bug,,315,50,75,45,40,45,60,5,False,315
+650,650,589,Escavalier,Bug,Steel,495,70,135,105,60,105,20,5,False,495
+651,651,590,Foongus,Grass,Poison,294,69,55,45,55,55,15,5,False,294
+652,652,591,Amoonguss,Grass,Poison,464,114,85,70,85,80,30,5,False,464
+653,653,592,Frillish,Water,Ghost,335,55,40,50,65,85,40,5,False,335
+654,654,593,Jellicent,Water,Ghost,480,100,60,70,85,105,60,5,False,480
+655,655,594,Alomomola,Water,,470,165,75,80,40,45,65,5,False,470
+656,656,595,Joltik,Bug,Electric,319,50,47,50,57,50,65,5,False,319
+657,657,596,Galvantula,Bug,Electric,472,70,77,60,97,60,108,5,False,472
+658,658,597,Ferroseed,Grass,Steel,305,44,50,91,24,86,10,5,False,305
+659,659,598,Ferrothorn,Grass,Steel,489,74,94,131,54,116,20,5,False,489
+660,660,599,Klink,Steel,,300,40,55,70,45,60,30,5,False,300
+661,661,600,Klang,Steel,,440,60,80,95,70,85,50,5,False,440
+662,662,601,Klinklang,Steel,,520,60,100,115,70,85,90,5,False,520
+663,663,602,Tynamo,Electric,,275,35,55,40,45,40,60,5,False,275
+664,664,603,Eelektrik,Electric,,405,65,85,70,75,70,40,5,False,405
+665,665,604,Eelektross,Electric,,515,85,115,80,105,80,50,5,False,515
+666,666,605,Elgyem,Psychic,,335,55,55,55,85,55,30,5,False,335
+667,667,606,Beheeyem,Psychic,,485,75,75,75,125,95,40,5,False,485
+668,668,607,Litwick,Ghost,Fire,275,50,30,55,65,55,20,5,False,275
+669,669,608,Lampent,Ghost,Fire,370,60,40,60,95,60,55,5,False,370
+670,670,609,Chandelure,Ghost,Fire,520,60,55,90,145,90,80,5,False,520
+671,671,610,Axew,Dragon,,320,46,87,60,30,40,57,5,False,320
+672,672,611,Fraxure,Dragon,,410,66,117,70,40,50,67,5,False,410
+673,673,612,Haxorus,Dragon,,540,76,147,90,60,70,97,5,False,540
+674,674,613,Cubchoo,Ice,,305,55,70,40,60,40,40,5,False,305
+675,675,614,Beartic,Ice,,485,95,110,80,70,80,50,5,False,485
+676,676,615,Cryogonal,Ice,,485,70,50,30,95,135,105,5,False,485
+677,677,616,Shelmet,Bug,,305,50,40,85,40,65,25,5,False,305
+678,678,617,Accelgor,Bug,,495,80,70,40,100,60,145,5,False,495
+679,679,618,Stunfisk,Ground,Electric,471,109,66,84,81,99,32,5,False,471
+680,680,619,Mienfoo,Fighting,,350,45,85,50,55,50,65,5,False,350
+681,681,620,Mienshao,Fighting,,510,65,125,60,95,60,105,5,False,510
+682,682,621,Druddigon,Dragon,,485,77,120,90,60,90,48,5,False,485
+683,683,622,Golett,Ground,Ghost,303,59,74,50,35,50,35,5,False,303
+684,684,623,Golurk,Ground,Ghost,483,89,124,80,55,80,55,5,False,483
+685,685,624,Pawniard,Dark,Steel,340,45,85,70,40,40,60,5,False,340
+686,686,625,Bisharp,Dark,Steel,490,65,125,100,60,70,70,5,False,490
+687,687,626,Bouffalant,Normal,,490,95,110,95,40,95,55,5,False,490
+688,688,627,Rufflet,Normal,Flying,350,70,83,50,37,50,60,5,False,350
+689,689,628,Braviary,Normal,Flying,510,100,123,75,57,75,80,5,False,510
+690,690,629,Vullaby,Dark,Flying,370,70,55,75,45,65,60,5,False,370
+691,691,630,Mandibuzz,Dark,Flying,510,110,65,105,55,95,80,5,False,510
+692,692,631,Heatmor,Fire,,484,85,97,66,105,66,65,5,False,484
+693,693,632,Durant,Bug,Steel,484,58,109,112,48,48,109,5,False,484
+694,694,633,Deino,Dark,Dragon,300,52,65,50,45,50,38,5,False,300
+695,695,634,Zweilous,Dark,Dragon,420,72,85,70,65,70,58,5,False,420
+696,696,635,Hydreigon,Dark,Dragon,600,92,105,90,125,90,98,5,False,600
+697,697,636,Larvesta,Bug,Fire,360,55,85,55,50,55,60,5,False,360
+698,698,637,Volcarona,Bug,Fire,550,85,60,65,135,105,100,5,False,550
+699,699,638,Cobalion,Steel,Fighting,580,91,90,129,90,72,108,5,True,580
+700,700,639,Terrakion,Rock,Fighting,580,91,129,90,72,90,108,5,True,580
+701,701,640,Virizion,Grass,Fighting,580,91,90,72,90,129,108,5,True,580
+702,702,641,TornadusIncarnate Forme,Flying,,580,79,115,70,125,80,111,5,True,580
+703,703,641,TornadusTherian Forme,Flying,,580,79,100,80,110,90,121,5,True,580
+704,704,642,ThundurusIncarnate Forme,Electric,Flying,580,79,115,70,125,80,111,5,True,580
+705,705,642,ThundurusTherian Forme,Electric,Flying,580,79,105,70,145,80,101,5,True,580
+706,706,643,Reshiram,Dragon,Fire,680,100,120,100,150,120,90,5,True,680
+707,707,644,Zekrom,Dragon,Electric,680,100,150,120,120,100,90,5,True,680
+708,708,645,LandorusIncarnate Forme,Ground,Flying,600,89,125,90,115,80,101,5,True,600
+709,709,645,LandorusTherian Forme,Ground,Flying,600,89,145,90,105,80,91,5,True,600
+710,710,646,Kyurem,Dragon,Ice,660,125,130,90,130,90,95,5,True,660
+711,711,646,KyuremBlack Kyurem,Dragon,Ice,700,125,170,100,120,90,95,5,True,700
+712,712,646,KyuremWhite Kyurem,Dragon,Ice,700,125,120,90,170,100,95,5,True,700
+713,713,647,KeldeoOrdinary Forme,Water,Fighting,580,91,72,90,129,90,108,5,False,580
+714,714,647,KeldeoResolute Forme,Water,Fighting,580,91,72,90,129,90,108,5,False,580
+715,715,648,MeloettaAria Forme,Normal,Psychic,600,100,77,77,128,128,90,5,False,600
+716,716,648,MeloettaPirouette Forme,Normal,Fighting,600,100,128,90,77,77,128,5,False,600
+717,717,649,Genesect,Bug,Steel,600,71,120,95,120,95,99,5,False,600
+718,718,650,Chespin,Grass,,313,56,61,65,48,45,38,6,False,313
+719,719,651,Quilladin,Grass,,405,61,78,95,56,58,57,6,False,405
+720,720,652,Chesnaught,Grass,Fighting,530,88,107,122,74,75,64,6,False,530
+721,721,653,Fennekin,Fire,,307,40,45,40,62,60,60,6,False,307
+722,722,654,Braixen,Fire,,409,59,59,58,90,70,73,6,False,409
+723,723,655,Delphox,Fire,Psychic,534,75,69,72,114,100,104,6,False,534
+724,724,656,Froakie,Water,,314,41,56,40,62,44,71,6,False,314
+725,725,657,Frogadier,Water,,405,54,63,52,83,56,97,6,False,405
+726,726,658,Greninja,Water,Dark,530,72,95,67,103,71,122,6,False,530
+727,727,659,Bunnelby,Normal,,237,38,36,38,32,36,57,6,False,237
+728,728,660,Diggersby,Normal,Ground,423,85,56,77,50,77,78,6,False,423
